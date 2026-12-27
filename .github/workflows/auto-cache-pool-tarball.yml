@@ -111,11 +111,11 @@ jobs:
           php prepare.php           +apcu +ds +ssh2  +uuid +protobuf +gettext --with-libavif=1 --show-tarball-hash=1 @macos
           # php sapi/scripts/download-php-src-archive.php
           php prepare.php  --show-tarball-hash=1 --with-php-version=8.1.34
-          php prepare.php  --show-tarball-hash=1 --with-php-version=8.2.36
-          php prepare.php  --show-tarball-hash=1 --with-php-version=8.3.37
-          php prepare.php  --show-tarball-hash=1 --with-php-version=8.4.28
-          php prepare.php  --show-tarball-hash=1 --with-php-version=8.5.13
-          php prepare.php  --show-tarball-hash=1 --with-php-version=8.6.0
+          php prepare.php  --show-tarball-hash=1 --with-php-version=8.2.37
+          php prepare.php  --show-tarball-hash=1 --with-php-version=8.3.38
+          php prepare.php  --show-tarball-hash=1 --with-php-version=8.4.29
+          php prepare.php  --show-tarball-hash=1 --with-php-version=8.5.14
+          php prepare.php  --show-tarball-hash=1 --with-php-version=8.6.1
 
           echo 'cygwin: https://www.cygwin.com/COPYING' >> bin/LICENSE
           cd ${{ github.workspace }}/pool/
